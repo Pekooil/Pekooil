@@ -1,4 +1,4 @@
-# Hey, I'm Darcy 👋
+# Hi! I'm Darcy :))
 
 I'm a software developer who enjoys building and shipping products that solve real-world problems.
 
